@@ -384,7 +384,7 @@
 
     <pcm-device>
         <id>204</id>
-        <name>TDM-LPAIF_AUD-RX-PRIMARY</name>
+        <name>QAIF-QAIF_AUD-RX-2</name>
         <props>
             <backend>1</backend>
         </props>
@@ -392,7 +392,7 @@
 
     <pcm-device>
         <id>205</id>
-        <name>TDM-LPAIF_AUD-TX-PRIMARY</name>
+        <name>QAIF-QAIF_AUD-TX-2</name>
         <props>
             <backend>1</backend>
         </props>
@@ -400,7 +400,7 @@
 
     <pcm-device>
         <id>206</id>
-        <name>TDM-LPAIF_RXTX-RX-PRIMARY</name>
+        <name>QAIF-QAIF_AUD-RX-8</name>
         <props>
             <backend>1</backend>
         </props>
@@ -408,7 +408,7 @@
 
     <pcm-device>
         <id>207</id>
-        <name>TDM-LPAIF_RXTX-TX-PRIMARY</name>
+        <name>QAIF-QAIF_AUD-TX-8</name>
         <props>
             <backend>1</backend>
         </props>
