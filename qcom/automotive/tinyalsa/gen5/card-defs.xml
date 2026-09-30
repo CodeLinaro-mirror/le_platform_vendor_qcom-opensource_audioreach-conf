@@ -550,6 +550,14 @@
         </props>
     </pcm-device>
 
+    <pcm-device>
+        <id>225</id>
+        <name>PCM_DUMMY-TX-0</name>
+        <props>
+            <backend>1</backend>
+        </props>
+    </pcm-device>
+
     <mixer>
         <id>1</id>
         <name>agm_mixer</name>
